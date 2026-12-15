@@ -78,8 +78,6 @@ I run self-hosted applications on my own servers. It's where I experiment with D
 
 ![ScriptCamilo's GitHub contribution graph](https://ghchart.rshah.org/4d8b65/ScriptCamilo)
 
-<sub>Contribution activity · See the full record on my <a href="https://github.com/ScriptCamilo">GitHub profile</a>.</sub>
-
 </div>
 
 ---
