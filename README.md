@@ -17,7 +17,7 @@
 
 Hey, I'm Rodrigo, also known as **ScriptCamilo**. I'm a software engineer from Brazil who likes building things and figuring out how they work, from an API to the server it runs on.
 
-I've worked on financial systems and multi-tenant SaaS products, mostly with **Node.js, TypeScript, NestJS and React**. These days I'm learning Rust and exploring a few different paths for my own projects.
+I've worked on financial systems and multi-tenant SaaS products, mostly with **Node.js, TypeScript, NestJS and React**. I've also built mobile features with React Native. These days I'm learning Rust and exploring a few different paths for my own projects.
 
 <details>
 <summary>🇧🇷 Leia em português</summary>
@@ -25,7 +25,7 @@ I've worked on financial systems and multi-tenant SaaS products, mostly with **N
 
 Oi! Sou Rodrigo, também conhecido como <strong>ScriptCamilo</strong>. Sou engenheiro de software e gosto de criar projetos e entender como as coisas funcionam, da API ao servidor onde ela roda.
 
-Já trabalhei com sistemas financeiros e produtos SaaS multi-tenant, principalmente com <strong>Node.js, TypeScript, NestJS e React</strong>. Atualmente estou aprendendo Rust e explorando novos caminhos nos meus projetos pessoais.
+Já trabalhei com sistemas financeiros e produtos SaaS multi-tenant, principalmente com <strong>Node.js, TypeScript, NestJS e React</strong>. Também desenvolvi funcionalidades mobile com React Native. Atualmente estou aprendendo Rust e explorando novos caminhos nos meus projetos pessoais.
 
 Nos meus projetos, quero usar Rust para backend e desktop, Flutter para mobile e JavaScript/TypeScript para a web. Também mantenho um homelab para hospedar aplicações e aprender mais sobre infraestrutura.
 
@@ -55,6 +55,7 @@ Rust and Flutter are part of my current learning and personal-project journey. M
 ![Node.js](https://img.shields.io/badge/Node.js-3C873A?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-C4344B?style=for-the-badge&logo=nestjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-245B70?style=for-the-badge&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-245B70?style=for-the-badge&logo=react&logoColor=61DAFB)
 
 **Infrastructure & data**
 
