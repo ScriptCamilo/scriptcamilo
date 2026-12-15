@@ -59,13 +59,19 @@ Rust and Flutter are part of my current learning and personal-project journey. M
 
 **Infrastructure & data**
 
+![AWS](https://img.shields.io/badge/AWS-DB8A24?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-343A40?style=for-the-badge&logo=linux&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2075B8?style=for-the-badge&logo=docker&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-416987?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-A83B35?style=for-the-badge&logo=redis&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-B86224?style=for-the-badge&logo=cloudflare&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-3D7951?style=for-the-badge&logo=nginx&logoColor=white)
+![Sentry](https://img.shields.io/badge/Sentry-6C5681?style=for-the-badge&logo=sentry&logoColor=white)
+![Dokploy](https://img.shields.io/badge/Dokploy-446B53?style=for-the-badge)
 
 ## 🏰 Inside the homelab
+
+I have also worked with AWS services including Lambda, API Gateway, RDS and S3.
 
 I run self-hosted applications on my own servers. It's where I experiment with Docker and Dokploy, set up domains and reverse proxies, and learn what it takes to keep services running. There's usually something new to configure—or troubleshoot.
 
@@ -75,8 +81,6 @@ I run self-hosted applications on my own servers. It's where I experiment with D
 
 ![GitHub followers](https://img.shields.io/github/followers/ScriptCamilo?style=for-the-badge&label=Followers&color=4d8b65)
 ![GitHub stars](https://img.shields.io/github/stars/ScriptCamilo?style=for-the-badge&label=Stars&color=b88845)
-
-![ScriptCamilo's GitHub contribution graph](https://ghchart.rshah.org/4d8b65/ScriptCamilo)
 
 </div>
 
