@@ -16,29 +16,25 @@
 
 ## 🧭 Meet the adventurer
 
-Hey, I'm Rodrigo, also known as **ScriptCamilo**. I'm a software engineer from Brazil who likes building things and figuring out how they work, from an API to the server it runs on.
+Hey, I'm Rodrigo, also known as **ScriptCamilo**. I'm a software engineer from Brazil focused on turning ideas into useful software.
 
-I've worked on financial systems and multi-tenant SaaS products, mostly with **JavaScript, TypeScript, Node.js, NestJS and React**. I've also built mobile apps with React Native and worked with integrations, cloud infrastructure and business automation.
+My professional experience includes building and maintaining financial systems, APIs, integrations and multi-tenant SaaS products. My main stack is **JavaScript and TypeScript**, with **Node.js, NestJS, React and Next.js**. I also work with **React Native and Expo** for mobile applications.
 
-These days, I'm diving deeper into the JavaScript and TypeScript ecosystem, software architecture, computer science fundamentals and artificial intelligence.
+I enjoy working across the product lifecycle: understanding business needs, designing practical solutions, building reliable applications and putting them into production. I also use AI-assisted development in my workflow and explore practical AI integrations, automations and system integrations that make products and businesses more effective.
 
-I use AI in my development workflow and explore how to bring it into the products I build, alongside automation tools and system integrations.
-
-Outside of work, I build my own products with Next.js and Supabase, experiment with new ideas and keep a homelab running on my own servers.
+For my own projects and client work, I focus on **Next.js, Supabase, React Native and Astro**, choosing tools that help me deliver, iterate and validate ideas quickly.
 
 <details>
 <summary>🇧🇷 Leia em português</summary>
 <br>
 
-Oi! Sou Rodrigo, também conhecido como <strong>ScriptCamilo</strong>. Sou engenheiro de software e gosto de criar projetos e entender como as coisas funcionam, da API ao servidor onde ela roda.
+Oi! Sou Rodrigo, também conhecido como <strong>ScriptCamilo</strong>. Sou engenheiro de software brasileiro e meu foco é transformar ideias em soluções de software úteis.
 
-Já trabalhei com sistemas financeiros e produtos SaaS multi-tenant, principalmente com <strong>JavaScript, TypeScript, Node.js, NestJS e React</strong>. Também desenvolvi aplicativos mobile com React Native e trabalhei com integrações, infraestrutura cloud e automações.
+Minha experiência profissional inclui desenvolvimento e manutenção de sistemas financeiros, APIs, integrações e produtos SaaS multi-tenant. Minha stack principal é **JavaScript e TypeScript**, com **Node.js, NestJS, React e Next.js**. Também trabalho com **React Native e Expo** para aplicações mobile.
 
-Atualmente, estou aprofundando meus conhecimentos no ecossistema JavaScript e TypeScript, arquitetura de software, fundamentos da computação e inteligência artificial.
+Gosto de atuar em todo o ciclo de desenvolvimento: entender as necessidades do negócio, desenhar soluções práticas, construir aplicações confiáveis e colocá-las em produção. Também utilizo IA como ferramenta de desenvolvimento e exploro integrações com inteligência artificial, automações e conexões entre sistemas para tornar produtos e negócios mais eficientes.
 
-Utilizo IA no meu fluxo de desenvolvimento e exploro sua integração aos produtos que construo, junto de ferramentas de automação e integração entre sistemas.
-
-Nos meus projetos pessoais, utilizo Next.js e Supabase e mantenho um homelab para experimentar ideias, hospedar aplicações e aprender mais sobre infraestrutura.
+Nos meus projetos e trabalhos para clientes, priorizo **Next.js, Supabase, React Native e Astro**, escolhendo ferramentas que me permitam entregar, iterar e validar ideias com agilidade.
 
 </details>
 
@@ -46,25 +42,24 @@ Nos meus projetos pessoais, utilizo Next.js e Supabase e mantenho um homelab par
 
 | Quest | Tools & knowledge | Status |
 |:--|:--|:--|
-| ⚔️ Software engineering | Architecture, system design & computer science | Leveling up |
-| 📚 JavaScript & TypeScript | Language fundamentals, Node.js & Deno | Deepening knowledge |
+| ⚔️ Software engineering | Software architecture, application design & engineering practices | Deepening knowledge |
+| 📚 JavaScript & TypeScript | Language fundamentals, Node.js & TypeScript ecosystem | Main focus |
 | 🌐 Web applications | React, Next.js & Tailwind CSS | Building |
-| ⚙️ Backend engineering | Node.js, NestJS & PostgreSQL | Building |
+| ⚙️ Backend engineering | Node.js, NestJS, APIs & PostgreSQL | Building |
 | 📱 Mobile apps | React Native & Expo | Building |
-| 🧠 Applied AI | LLMs, AI agents & AI-assisted development | Exploring and building |
+| 🧠 Applied AI | LLM integrations, AI agents & AI-assisted development | Exploring and building |
 | 🔮 Automation | n8n, APIs & webhooks | Building |
 | 🛡️ Product development | Next.js & Supabase | Building |
-| 🏰 Homelab | Linux, Docker & Dokploy | Always tinkering |
+| 🏰 Homelab | Linux, Docker, Cloudflare & Dokploy | Always tinkering |
 | 🎮 Interactive worlds | Phaser & Three.js | Exploring |
 
 ## 🛠️ The adventurer's toolkit
 
-**Core languages & runtimes**
+**Core languages & runtime**
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-E5C14B?style=for-the-badge&logo=javascript&logoColor=1b1b1b)
 ![Node.js](https://img.shields.io/badge/Node.js-3C873A?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Deno](https://img.shields.io/badge/Deno-243244?style=for-the-badge&logo=deno&logoColor=white)
 
 **Application development**
 
@@ -73,6 +68,7 @@ Nos meus projetos pessoais, utilizo Next.js e Supabase e mantenho um homelab par
 ![NestJS](https://img.shields.io/badge/NestJS-C4344B?style=for-the-badge&logo=nestjs&logoColor=white)
 ![React Native](https://img.shields.io/badge/React_Native-245B70?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Expo](https://img.shields.io/badge/Expo-242936?style=for-the-badge&logo=expo&logoColor=white)
+![Astro](https://img.shields.io/badge/Astro-29243C?style=for-the-badge&logo=astro&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-267E94?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
 **AI & automation**
